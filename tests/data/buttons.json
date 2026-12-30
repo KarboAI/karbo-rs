@@ -1,0 +1,244 @@
+[
+ [
+  {
+   "id": "plain",
+   "label": "Plain",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": null
+  }
+ ],
+ [
+  {
+   "id": "all",
+   "label": "All",
+   "shape": "capsule",
+   "corner_radius": 20,
+   "color": {
+    "hex": "#112233",
+    "text_hex": "#445566",
+    "gradient": {
+     "start_hex": "#22C55E",
+     "end_hex": "#15803D",
+     "direction": "diagonal"
+    }
+   },
+   "interaction": {
+    "type": "swipe",
+    "swipe": {
+     "text": "Slide",
+     "fill_hex": "#010203"
+    }
+   },
+   "animations": [
+    {
+     "kind": "pulse",
+     "speed_ms": 900
+    },
+    {
+     "kind": "neon",
+     "color_hex": "#ABCDEF",
+     "blur": 7
+    },
+    {
+     "kind": "glitch",
+     "intensity_px": 4,
+     "frequency_ms": 1500
+    },
+    {
+     "kind": "outline",
+     "color_hex": "#FEDCBA",
+     "thickness_px": 3,
+     "corner_radius": 9
+    }
+   ],
+   "particles": {
+    "type": "star",
+    "color_hex": "#123456",
+    "intensity": 5
+   }
+  },
+  {
+   "id": "defaults",
+   "label": "Defaults",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": {
+     "start_hex": "#1",
+     "end_hex": "#2",
+     "direction": "horizontal"
+    }
+   },
+   "interaction": {
+    "type": "swipe",
+    "swipe": {
+     "text": "x",
+     "fill_hex": "#22C55E"
+    }
+   },
+   "animations": [
+    {
+     "kind": "pulse",
+     "speed_ms": 1200
+    },
+    {
+     "kind": "neon",
+     "color_hex": "#6C8CFF",
+     "blur": 12
+    },
+    {
+     "kind": "glitch",
+     "intensity_px": 3,
+     "frequency_ms": 2500
+    },
+    {
+     "kind": "outline",
+     "color_hex": "#FFFFFF",
+     "thickness_px": 2,
+     "corner_radius": 12
+    }
+   ],
+   "particles": {
+    "type": "star",
+    "color_hex": "#FFD54F",
+    "intensity": 3
+   }
+  }
+ ],
+ [
+  {
+   "id": "spark",
+   "label": "spark",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": {
+    "type": "spark",
+    "color_hex": "#FFD54F",
+    "intensity": 3
+   }
+  },
+  {
+   "id": "confetti",
+   "label": "confetti",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": {
+    "type": "confetti",
+    "color_hex": "#FF7AB6",
+    "intensity": 3
+   }
+  },
+  {
+   "id": "heart",
+   "label": "heart",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": {
+    "type": "heart",
+    "color_hex": "#FF4D6D",
+    "intensity": 3
+   }
+  },
+  {
+   "id": "pixel",
+   "label": "pixel",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": {
+    "type": "pixel",
+    "color_hex": "#22C55E",
+    "intensity": 3
+   }
+  },
+  {
+   "id": "smoke",
+   "label": "smoke",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": {
+    "type": "smoke",
+    "color_hex": "#9CA3AF",
+    "intensity": 3
+   }
+  }
+ ],
+ [
+  {
+   "id": "raw",
+   "new_field": 1
+  },
+  {
+   "id": "mixed",
+   "label": "Mixed",
+   "shape": "rectangle",
+   "corner_radius": 12,
+   "color": {
+    "hex": "#6C8CFF",
+    "text_hex": "#FFFFFF",
+    "gradient": null
+   },
+   "interaction": {
+    "type": "tap"
+   },
+   "animations": [],
+   "particles": null
+  }
+ ]
+]
